@@ -1,0 +1,52 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Aman Kumar",
+      "section": "A",
+      "marks": {
+        "math": 78,
+        "science": 82,
+        "english": 74
+      },
+      "total": 234,
+      "grade": "B"
+    },
+    {
+      "id": "2",
+      "name": "Sara Sharma",
+      "section": "B",
+      "marks": {
+        "math": 92,
+        "science": 88,
+        "english": 95
+      },
+      "total": 275,
+      "grade": "A"
+    },
+    {
+      "id": null,
+      "name": "Yanshi Agarwal",
+      "section": "A",
+      "marks": {
+        "math": 90,
+        "science": 95,
+        "english": 92
+      },
+      "total": 277,
+      "grade": "A"
+    },
+    {
+      "id": null,
+      "name": "khushi",
+      "section": "C",
+      "marks": {
+        "math": 80,
+        "science": 90,
+        "english": 85
+      },
+      "total": 255,
+      "grade": "A"
+    }
+  ]
+}
